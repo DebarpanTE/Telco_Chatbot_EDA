@@ -1,0 +1,255 @@
+/* Enhanced TCL Q&A Chatbot Styles */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Root variables for consistent theming */
+:root {
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --secondary-gradient: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%);
+    --success-gradient: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+    --warning-gradient: linear-gradient(135deg, #FF9800 0%, #F57C00 100%);
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --shadow-light: 0 8px 32px rgba(102, 126, 234, 0.2);
+    --shadow-hover: 0 12px 40px rgba(102, 126, 234, 0.4);
+    --border-radius: 15px;
+    --border-radius-small: 8px;
+    --transition: all 0.3s ease;
+}
+
+/* Global styling */
+.main {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(45deg, #f0f2ff, #faf5ff);
+    min-height: 100vh;
+}
+
+/* Hide Streamlit branding */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* Custom card styling */
+.chat-card {
+    transition: var(--transition);
+    animation: slideIn 0.5s ease-out;
+}
+
+.chat-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: var(--shadow-hover) !important;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Button styling */
+.stButton > button {
+    border-radius: 25px !important;
+    border: none !important;
+    background: var(--primary-gradient) !important;
+    color: white !important;
+    font-weight: 500 !important;
+    font-family: 'Inter', sans-serif !important;
+    transition: var(--transition) !important;
+    box-shadow: var(--shadow-light) !important;
+    padding: 0.5rem 1.5rem !important;
+}
+
+.stButton > button:hover {
+    transform: scale(1.05) !important;
+    box-shadow: var(--shadow-hover) !important;
+}
+
+.stButton > button:active {
+    transform: scale(0.98) !important;
+}
+
+/* Special button variants */
+.stButton > button[kind="primary"] {
+    background: var(--success-gradient) !important;
+}
+
+.stButton > button[kind="secondary"] {
+    background: var(--warning-gradient) !important;
+}
+
+/* Metric cards */
+div[data-testid="metric-container"] {
+    background: var(--glass-bg) !important;
+    backdrop-filter: blur(10px) !important;
+    border-radius: var(--border-radius) !important;
+    padding: 1.5rem !important;
+    border: 1px solid var(--glass-border) !important;
+    box-shadow: var(--shadow-light) !important;
+    transition: var(--transition) !important;
+}
+
+div[data-testid="metric-container"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: var(--shadow-hover) !important;
+}
+
+/* Expander styling */
+.streamlit-expanderHeader {
+    background: var(--glass-bg) !important;
+    border-radius: var(--border-radius-small) !important;
+    border: 1px solid var(--glass-border) !important;
+    font-weight: 500 !important;
+    transition: var(--transition) !important;
+}
+
+.streamlit-expanderHeader:hover {
+    background: rgba(102, 126, 234, 0.15) !important;
+    transform: scale(1.01) !important;
+}
+
+/* Code block styling */
+.stCodeBlock {
+    border-radius: var(--border-radius-small) !important;
+    border: 1px solid var(--glass-border) !important;
+    background: rgba(0, 0, 0, 0.05) !important;
+    backdrop-filter: blur(5px) !important;
+}
+
+/* File uploader styling */
+.stFileUploader {
+    border: 2px dashed var(--glass-border) !important;
+    border-radius: var(--border-radius) !important;
+    background: var(--glass-bg) !important;
+    padding: 2rem !important;
+    text-align: center !important;
+    transition: var(--transition) !important;
+}
+
+.stFileUploader:hover {
+    border-color: rgba(102, 126, 234, 0.5) !important;
+    background: rgba(102, 126, 234, 0.05) !important;
+}
+
+/* Selectbox styling */
+.stSelectbox > div > div {
+    border-radius: var(--border-radius-small) !important;
+    border: 1px solid var(--glass-border) !important;
+    background: var(--glass-bg) !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+/* Text input styling */
+.stTextInput > div > div > input {
+    border-radius: var(--border-radius-small) !important;
+    border: 1px solid var(--glass-border) !important;
+    background: var(--glass-bg) !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+/* Chat input styling */
+.stChatInput > div {
+    border-radius: 25px !important;
+    border: 1px solid var(--glass-border) !important;
+    background: var(--glass-bg) !important;
+    backdrop-filter: blur(10px) !important;
+    box-shadow: var(--shadow-light) !important;
+}
+
+/* Sidebar styling */
+.css-1d391kg {
+    background: var(--glass-bg) !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+/* Info/Success/Warning/Error boxes */
+.stAlert {
+    border-radius: var(--border-radius-small) !important;
+    border: none !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+div[data-testid="stAlert"][data-baseweb="notification"] {
+    border-radius: var(--border-radius-small) !important;
+}
+
+/* Progress bar */
+.stProgress > div > div {
+    background: var(--primary-gradient) !important;
+    border-radius: 10px !important;
+}
+
+/* Spinner */
+.stSpinner > div {
+    border-color: #667eea transparent transparent transparent !important;
+}
+
+/* Tabs styling */
+.stTabs [data-baseweb="tab-list"] {
+    background: var(--glass-bg) !important;
+    border-radius: var(--border-radius-small) !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: var(--border-radius-small) !important;
+    color: #667eea !important;
+    font-weight: 500 !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: var(--primary-gradient) !important;
+    color: white !important;
+}
+
+/* Custom animations */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(102, 126, 234, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(102, 126, 234, 0); }
+}
+
+.pulse-animation {
+    animation: pulse 2s infinite;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .chat-card {
+        margin: 10px 5px !important;
+        padding: 15px !important;
+    }
+    
+    .stButton > button {
+        padding: 0.4rem 1rem !important;
+        font-size: 0.9rem !important;
+    }
+    
+    div[data-testid="metric-container"] {
+        padding: 1rem !important;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-gradient);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #5a6fd8 0%, #6a4c93 100%);
+}

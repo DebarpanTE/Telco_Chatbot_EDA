@@ -1,0 +1,61 @@
+# Core UI and LLM
+streamlit
+streamlit-swipecards
+streamlit-extras
+
+# Data Science and I/O
+pandas
+openpyxl
+numpy
+scikit-learn
+pyarrow
+statsmodels
+scipy
+pydantic
+pillow
+# Visualization
+matplotlib
+seaborn
+plotly
+altair
+pylance
+kaleido  # For plotly static image export
+
+# Machine Learning Extensions
+xgboost         # Optional for advanced ML
+lightgbm         # Optional for advanced ML
+
+# Time Series Specific
+arch         # For GARCH models (optional)
+
+# Feature Selection and Analysis
+feature-engine     # Optional for advanced feature engineering
+
+pipreqs
+
+# LLM Integration and Utility
+google-generativeai
+python-dotenv
+langchain
+ollama
+chromadb
+langchain-google-genai
+tabulate
+
+# PDF Support
+pymupdf
+
+# Additional Utility
+tqdm # Progress bars for long-running analytics
+joblib  # For model serialization\
+requests
+
+# SQL Processing
+sqlparse
+# Note: sqlite3 is a built-in Python module, no need to install
+# ---- Optional EDA (choose ONE approach) ----
+# Option A (Python 3.12 only): ydata-profiling is the successor to pandas-profiling.
+# ydata-profiling>=4.6 ; python_version < "3.13"
+
+# Option B (Python 3.13 compatible): use Sweetviz for quick EDA reports.
+# sweetviz
